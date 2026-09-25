@@ -1,0 +1,3 @@
+Важным моментом является загрузка именно **FjwW CSV** файла. Другие программа будет читать с ошибками.
+
+![DownloadFromOrgeo.gif](https://github.com/Levsha-Sl/AssetsWikis/blob/main/OrientBase/GIF/DownloadFromOrgeo.gif)
