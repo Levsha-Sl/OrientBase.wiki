@@ -1,1 +1,1 @@
-Welcome to the OrientBase wiki!
+Скоро здесь будет инструкция
